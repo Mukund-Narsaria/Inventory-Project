@@ -1,0 +1,157 @@
+/* 🧊 Reset + Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f3f4f6; /* Soft gray-blue background */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+.wrapper {
+  width: 95%;
+  max-width: 900px;
+  text-align: center;
+}
+
+h1 {
+  color: #2c3e50;
+  font-weight: 600;
+  margin-bottom: 25px;
+  letter-spacing: 0.5px;
+}
+
+/* 🩶 Container */
+.container {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: scale(1.01);
+}
+
+/* ✏️ Form Section */
+.form-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.form-section input {
+  flex: 1 1 25%;
+  min-width: 200px;
+  padding: 12px;
+  border: 1px solid #ccd1d9;
+  border-radius: 8px;
+  background: #fafafa;
+  transition: all 0.3s ease;
+}
+
+.form-section input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.3);
+}
+
+.form-section button {
+  background: #4a90e2;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.form-section button:hover {
+  background: #357abd;
+}
+
+/* 📋 Table */
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px 14px;
+  text-align: center;
+}
+
+th {
+  background: #4a90e2;
+  color: white;
+  font-weight: 500;
+}
+
+tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+tr:hover {
+  background-color: #eef3f9;
+  transition: 0.3s ease;
+}
+
+td {
+  border-bottom: 1px solid #e6e9ed;
+}
+
+/* 🧭 Action Buttons */
+.action-btn {
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.edit {
+  background-color: #5cb85c;
+  color: white;
+}
+
+.edit:hover {
+  background-color: #4cae4c;
+}
+
+.delete {
+  background-color: #d9534f;
+  color: white;
+}
+
+.delete:hover {
+  background-color: #c9302c;
+}
+
+/* 📱 Responsive */
+@media (max-width: 600px) {
+  .form-section {
+    flex-direction: column;
+  }
+
+  .form-section input,
+  .form-section button {
+    width: 100%;
+  }
+}
